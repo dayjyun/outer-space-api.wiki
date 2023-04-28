@@ -18,13 +18,17 @@ As an unregistered user, I want to be able to signup for the website via a sign-
    - The API will return an error
       - So I can know to re-enter my credentials and attempt to log in again.
 
-# Musicians
-- See all instruments I own
-- Add an instrument
-- Edit an instrument
-- Delete an instrument
+# Planets
+- See all planets
+- See a Planet by Id
+- Add a planet
+- Edit a planet
+- Delete a planet
 
-# Instruments
-- See all instruments
-- Add an instrument
-- Edit an instrument
+# SolarSystems
+- See all solar systems (planets)
+- See solar system by ID
+- Add a solar system
+- Edit a solar system
+- Delete a solar system
+
