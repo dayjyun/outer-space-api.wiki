@@ -2,7 +2,7 @@ Welcome to the music-spring-project wiki!
 
 # Sign Up
 As an unregistered user, I want to be able to signup for the website via a sign-up form.
-- When I'm on the `/signup` page:
+- When I'm on the `/register` page:
    - I want to be able to enter my credentials (email, password) on a form.
       - The website will register me as an authorized user upon successful completion of the sign-up form.
 
@@ -18,17 +18,42 @@ As an unregistered user, I want to be able to signup for the website via a sign-
    - The API will return an error
       - So I can know to re-enter my credentials and attempt to log in again.
 
-# Planets
-- See all planets
-- See a Planet by Id
-- Add a planet
-- Edit a planet
-- Delete a planet
-
 # SolarSystems
-- See all solar systems (planets)
-- See solar system by ID
-- Add a solar system
-- Edit a solar system
-- Delete a solar system
+As an unregistered user, I want to be able to see all the Solar Systems saved in the database.
+- So that everyone has access to view the data on the page
+
+As an unregistered user, I want to be able to see a specific Solar System saved in the database.
+- So that everyone has access to view the data on the page
+
+As an Astronomer, I want to be able to create a Solar System and save it in the database
+- Only an Astronomer has access to create a Solar System
+   - So that unauthorized users do not create records they're not allowed to create
+
+As an Astronomer, I want to be able to edit a Solar System saved in the database
+- Only an Astronomer has access to edit a Solar System
+   - So that unauthorized users do not edit records they're not allowed to edit
+
+As an Astronomer, I want to be able to delete a Solar System saved in the database
+- Only an Astronomer has access to delete a Solar System
+   - So that unauthorized users do not delete records they're not allowed to delete
+
+# Planets
+As an unregistered user, I want to be able to see all the planets saved in the database.
+- So that everyone has access to view the data on the page
+
+As an unregistered user, I want to be able to see a specific planet saved in the database.
+- So that everyone has access to view the data on the page
+
+As an Astronomer, I want to be able to create a planet and save it in the database
+- Only an Astronomer has access to create a Planet
+   - So that unauthorized users do not create records they're not allowed to create
+
+As an Astronomer, I want to be able to edit a planet saved in the database
+- Only an Astronomer has access to edit a Planet
+   - So that unauthorized users do not edit records they're not allowed to edit
+
+As an Astronomer, I want to be able to delete a planet saved in the database
+- Only an Astronomer has access to delete a Planet
+   - So that unauthorized users do not delete records they're not allowed to delete
+
 
