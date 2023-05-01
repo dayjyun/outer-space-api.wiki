@@ -1,6 +1,6 @@
 Welcome to the music-spring-project wiki!
 
-# Sign Up
+# Astronomers
 As an unregistered user, I want to be able to signup for the website via a sign-up form.
 - When I'm on the `/register` page:
    - I want to be able to enter my credentials (email, password) on a form.
@@ -10,7 +10,7 @@ As an unregistered user, I want to be able to signup for the website via a sign-
    - I want the website to display a message stating login failed. 
       - So that I can enter my information into the fields and submit it again.
 
-* Log In
+## Log In
 - When I'm on the `/login` page:
    - I would like to enter my credentials (email, and password) on a form.
       - So that I can access the website and use its functionality
